@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>강남 GPUDrive 통합 맵 — top-down</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="loading">
+  <div class="loading-card">
+    <div class="loading-title">강남 통합 맵 로딩 중…</div>
+    <div class="loading-status" id="loading-status">scene 다운로드 시작</div>
+    <progress id="loading-progress" value="0" max="100"></progress>
+  </div>
+</div>
+
+<aside id="sidebar">
+  <h1>강남 GPUDrive top-down</h1>
+  <p class="muted">B110 SEC001..SEC034 — merged Gangnam scene.</p>
+
+  <h2>GPS 좌표 매칭</h2>
+  <form id="match-form" autocomplete="off">
+    <label>lat <input id="in-lat" type="number" step="0.000001" placeholder="37.499640" /></label>
+    <label>lon <input id="in-lon" type="number" step="0.000001" placeholder="127.074659" /></label>
+    <button type="submit">match</button>
+  </form>
+  <p class="muted small">또는 캔버스를 클릭하세요.</p>
+
+  <div id="info">
+    <em>아직 매칭 결과 없음.</em>
+  </div>
+
+  <h2>레이어</h2>
+  <ul id="layers"></ul>
+
+  <h2>섹션 상태</h2>
+  <ul id="section-list" class="small"></ul>
+</aside>
+
+<canvas id="canvas"></canvas>
+<div id="hud">
+  <div><b>줌</b> 휠 / pinch</div>
+  <div><b>팬</b> 드래그</div>
+  <div><b>매치</b> 클릭</div>
+  <div><b>리셋</b> 더블 클릭</div>
+  <div id="hud-cursor"></div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>

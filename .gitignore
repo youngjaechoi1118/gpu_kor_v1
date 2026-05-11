@@ -31,6 +31,24 @@ data/processed/sampled/*
 data/processed/hand_designed/*
 analyze/figures/*
 
+# gpu_kor_v1 — heavy build outputs go to GitHub Release zip, not the repo
+data/processed/b110/
+data/processed/smart/
+data/processed/cosmos/
+logs/_merged/_merged_topdown.png
+logs/_merged/_pipeline_status.tsv
+logs/_merged/cosmos_export.log
+logs/_merged/run_all.log
+logs/SEC*/pipeline.log
+logs/renders/
+logs/gpudrive_build*.log
+logs/web_viewer.log
+logs/web_viewer.pid
+logs/g1_inventory_results.json
+logs/.prompts/
+logs/.gpudrive_build.pid
+.venv/
+
 # Logging
 /wandb
 /wandb*
